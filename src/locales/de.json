@@ -1,0 +1,152 @@
+{
+  "nav": {
+    "about": "Über mich",
+    "experience": "Erfahrung",
+    "projects": "Projekte",
+    "education": "Ausbildung",
+    "skills": "Fähigkeiten",
+    "creative": "Kreativ",
+    "contact": "Kontakt",
+    "resume": "Lebenslauf"
+  },
+  "hero": {
+    "role1": "Full Stack Developer",
+    "role2": "MERN | NEXT.js",
+    "role3": "Content Creator",
+    "role4": "Problem Solver",
+    "description": "Ein systemorientierter Ingenieur mit Erfahrung in der Full-Stack-Entwicklung und einer wachsenden fachlichen Grundlage im Bereich Werkstofftechnik, der sich darauf konzentriert, sinnvolle Lösungen an der Schnittstelle von Software, Ingenieurwesen und realer Anwendung zu entwickeln."
+  },
+  "about": {
+    "title": "Über mich",
+    "description1": "Ich bin ein Full Stack Developer mit einem Bachelor-Abschluss in Maschinenbau und einer Leidenschaft für moderne, skalierbare Webanwendungen. Meine einzigartige Karriere—von Maschinenbau zu IT, durch Kundenbeziehungen und Lohnverwaltung, bis hin zum M.Sc. in Materialwissenschaften an der RWTH Aachen—zeigt meine Anpassungsfähigkeit und meinen Wunsch, über Disziplinen hinweg zu wachsen.",
+    "description2": "Bei TGH Tech habe ich Full-Stack-Plattformen für 100+ gleichzeitige Benutzer entwickelt, die Systemverfügbarkeit auf 99,5% erhöht und Sicherheitslücken um 85% reduziert. Ich spezialisiere mich auf REST-APIs, Echtzeit-Kommunikation mit Socket.io und sichere, leistungsstarke Webanwendungen mit React, Node.js und MongoDB.",
+    "description3": "Neben dem Programmieren bin ich leidenschaftlich bei Content Creation, Videografie und dem Verbinden von Menschen. Ich glaube an kontinuierliches Lernen und die Nutzung von Technologie für sinnvollen Impact. Derzeit bin ich auch als MERN Stack Trainer bei Entri tätig.",
+    "viewResume": "Lebenslauf anzeigen",
+    "techStack": "Technologie-Stack",
+    "programmingLanguages": "Programmiersprachen",
+    "frontendUI": "Frontend & UI",
+    "backendAPIs": "Backend & APIs",
+    "databasesServices": "Datenbanken & Dienste",
+    "toolsPlatforms": "Tools & Plattformen",
+    "languages": "Sprachen",
+    "academicResearch": "Akademische Forschung",
+    "batchesis": "Analyse der tribologischen Eigenschaften von Senföl als Schmiermittel"
+  },
+  "experience": {
+    "role1": "Master-Student",
+    "role2": "Freelance Trainer (Webentwicklung)",
+    "role3": "Full Stack Developer",
+    "role4": "Full Stack Developer Praktikant",
+    "role5": "Lohnabrechnung und Zeiterfassungsassistent",
+    "role6": "Kundenservice-Mitarbeiter",
+    "role7": "Business Development Associate",
+    "desc1.1": "Absolvierung von M.Sc. Materialwissenschaften",
+    "desc2.1": "Schulung von 50+ Fachkräften im MERN-Stack mit 85% Erfolgsquote bei der Fähigkeitsentwicklung",
+    "desc2.2": "Anleitung von Studierenden durch Real-World-Projekte mit 90% praktischer Anwendungserfolg",
+    "desc2.3": "Anerkennung für Exzellenz in Lehre und Lehrplanentwicklung",
+    "desc3.1": "Reduzierung von Sicherheitslücken um ~85% durch mehrschichtige Middleware, einschließlich Helmet.js, XSS-Sanitization und Rate Limiting",
+    "desc3.2": "Verhinderung von ~95% der Injektionsangriffe durch mehrschichtige Input-Validierung und MongoDB-Sanitierung",
+    "desc3.3": "Frontend-Performance um ~35% optimiert, wodurch die durchschnittliche Seitenladezeit von 2,8s auf 1,8s reduziert wurde",
+    "desc3.4": "API-Zuverlässigkeit um ~90% verbessert durch strukturierte Fehlerbehandlung und Rate Limiting (1000 req/15min)",
+    "desc3.5": "Architektur von Full-Stack-Plattformen mit 100+ Routen, einschließlich Echtzeit-Messaging mit Socket.io",
+    "desc3.6": "Erreichte 95%+ TypeScript-Abdeckung über 200+ Komponenten, wodurch Wartbarkeit und Code-Stabilität um ~40% verbessert wurden",
+    "desc4.1": "Entwicklung und Bereitstellung von Websites mit React (Frontend) und Node.js/Express/MongoDB (Backend)",
+    "desc4.2": "Beitrag zu Live-Webanwendungen und Implementierung neuer Funktionen",
+    "desc4.3": "Zusammenarbeit mit Mentoren zur Implementierung von Prozessverbesserungen und innovativen Lösungen",
+    "desc5.1": "Verwaltung genauer Zeiterfassungsaufzeichnungen mit 100% Gehaltsgenauigkeit",
+    "desc5.2": "Auflösung von Diskrepanzen und Datenüberprüfung für die Compliance",
+    "desc5.3": "Führung eines Teams von 15 Mitgliedern, Verbesserung ihrer Leistung auf professionellem Niveau",
+    "desc6.1": "Kundenzufriedenheit um 20% durch Anrufe, E-Mails und Chats verbessert",
+    "desc6.2": "Wartezeiten um 25% durch effiziente Anrufvolumenverwaltung reduziert",
+    "desc6.3": "Kundenbindung um 15% durch personalisierte Lösungen erhöht",
+    "desc6.4": "Auszeichnung 'Shining Star' (Best Performer) im Oktober 2022",
+    "desc7.1": "Kundenakquisition um 25% durch maßgeschneiderte Lösungen erhöht",
+    "desc7.2": "Kundenzufriedenheit und Wiedergeschäft um 30% gesteigert",
+    "desc7.3": "Entwicklung von Angeboten und Verhandlung von Verträgen, Verbesserung der Konversionsraten um 20%"
+  },
+  "projects": {
+    "title": "Projekte",
+    "viewAll": "Alle Projekte anzeigen",
+    "hide": "Projekte ausblenden",
+    "findus": {
+      "desc": "Vollständige MERN-App, die Reisenden hilft, Unterkunft zu finden und sich mit Gastgebern zu verbinden. Verfügt über Echtzeit-Chat mit Socket.io, Kartenintegration mit Leaflet, JWT-Authentifizierung und Community-Building-Funktionalität."
+    },
+    "peoplebusiness": {
+      "desc": "Moderne Unternehmenswebsite für eine HR-Beratungsfirma. Erstellt mit Next.js für SSR, Storyblok als Headless CMS für flexible Content-Verwaltung und Framer Motion für sanfte Animationen."
+    },
+    "projectsmate": {
+      "desc": "Vollständige Project-Management-Plattform für 100+ gleichzeitige Benutzer. Echtzeit-Zusammenarbeit, Analytics-Dashboard, Socket.io-Messaging und umfassende Security-Middleware, die Schwachstellen um 85% reduziert."
+    },
+    "searchive": {
+      "desc": "Job-Einstellungsplattform mit Bewerbungsverfolgung und API-Integrationen. Entwickelt in Zusammenarbeit mit Fokus auf Skalierbarkeit und nahtlose Benutzererfahrung für Arbeitgeber und Jobsuchende."
+    },
+    "upstocks": {
+      "desc": "MERN-Inventory-Management-App ermöglicht nahtlose Produkt- und Kategorieverwaltung mit JWT-Authentifizierung und automatischer Bestandsverfolgung."
+    },
+    "codera": {
+      "desc": "Dynamische, responsive Website mit React und integrierter API für die Verwaltung von Benutzeranfragen mit starken Routing-Funktionalitäten."
+    },
+    "stickynotes": {
+      "desc": "Interaktive Notizen-Anwendung mit lebendiger Benutzeroberfläche und benutzerfreundlichem Notizblock-Erlebnis."
+    },
+    "analogclock": {
+      "desc": "Responsive analoge Uhr mit Echtzeitanzeige und Datuminformationen."
+    }
+  },
+  "education": {
+    "degree1": "M.Sc. Materialwissenschaften",
+    "degree2": "Full Stack Entwicklung (MERN)",
+    "degree3": "Bachelor of Technology in Maschinenbau",
+    "degree4": "Höhere Sekundarausbildung",
+    "degree5": "Grundausbildung",
+    "field1": "Materialwissenschaften (Internationales Profil)",
+    "field2": "Programmierung & Webentwicklung",
+    "field3": "Maschinenbau",
+    "field4": "Naturwissenschaften",
+    "field5": "ICSE-Lehrplan",
+    "highlights1.1": "Fortgeschrittene Materialwissenschaften und Ingenieurwesen",
+    "highlights1.2": "Nachhaltige Materialforschung",
+    "highlights1.3": "Internationale akademische Exzellenz",
+    "highlights2.1": "Expertise in MongoDB, Express.js, React.js und Node.js gewonnen",
+    "highlights2.2": "Entwicklung und Bereitstellung dynamischer Full-Stack-Anwendungen",
+    "highlights2.3": "Optimierung von Codierungspraktiken, Versionskontrolle und Leistungsoptimierung",
+    "highlights3.1": "Thesis: Analyse der tribologischen Eigenschaften von Senföl als Schmiermittel",
+    "highlights3.2": "Beherrschung von Thermodynamik, Strömungsmechanik, Maschinendesign und Fertigung",
+    "highlights3.3": "Anwendung theoretischer Kenntnisse zur Lösung realer Ingenieurbauaufgaben",
+    "highlights3.4": "Entwicklung von Expertise in Datenanalyse, Experimentation und technischem Bericht",
+    "highlights4.1": "Studium von Mathematik, Chemie, Physik und Biologie",
+    "highlights4.2": "Solide wissenschaftliche Grundlagen durch Coursework und Experimente aufgebaut",
+    "highlights4.3": "Datenanalyse in Laborarbeit der Naturwissenschaften durchgeführt",
+    "highlights5.1": "Erfolgreicher Abschluss des ICSE-Lehrplans mit solider Grundlage in Mathematik, Naturwissenschaften und Englisch",
+    "highlights5.2": "Konsistente Leistung über alle Fachbereiche, die analytische und Denkfähigkeiten widerspiegelt"
+  },
+  "skills": {
+    "technical": "Technische Fähigkeiten",
+    "technicalDesc": "Kernsteuerungen und Frameworks, mit denen ich arbeite",
+    "professional": "Berufliche Fähigkeiten",
+    "professionalDesc": "Kommunikation, Führung und Geschäftskompetenz"
+  },
+  "creative": {
+    "youtube": "Finding Zen - YouTube-Kanal",
+    "youtubeDesc": "Eine zweimonatige Solotramptour durch 15 indische Bundesstaaten, dokumentiert durch einen Vollzeit-Reise-Vlog. Der Fokus liegt auf kultureller Eintauchen, menschlichen Beziehungen und persönlichem Wachstum, erzählt durch authentisches Storytelling und Kinematografie.",
+    "watchChannel": "Kanal ansehen",
+    "interestsTitle": "Interessen, die mich inspirieren",
+    "interest1": "Lesen",
+    "interestDesc1": "Literatur zur Selbstverbesserung und persönlichem Wachstum",
+    "interest2": "Reisen & Kultur",
+    "interestDesc2": "Erkundung vielfältiger Kulturen und Traditionen",
+    "interest3": "Fitness",
+    "interestDesc3": "Aktiver Lebensstil durch Fitnessstudio und Trainings",
+    "interest4": "Technologie & Innovation",
+    "interestDesc4": "Bleiben Sie auf dem Laufenden mit den neuesten Trends",
+    "interest5": "Praktische Technik",
+    "interestDesc5": "Auseinandernehmen und Reparieren von Maschinen"
+  },
+  "contact": {
+    "title": "Kontakt",
+    "description": "Ich freue mich immer auf Diskussionen über neue Projekte, kreative Ideen oder Zusammenarbeitsmöglichkeiten. Ob Sie über Technik, Content Creation oder einfach nur zum Netzwerken chatten möchten – nehmen Sie gerne Kontakt auf!",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "copyright": "Alle Rechte vorbehalten."
+  }
+}

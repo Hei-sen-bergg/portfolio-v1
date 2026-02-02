@@ -1,0 +1,152 @@
+{
+  "nav": {
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "education": "Education",
+    "skills": "Skills",
+    "creative": "Creative",
+    "contact": "Contact",
+    "resume": "Resume"
+  },
+  "hero": {
+    "role1": "Full Stack Developer",
+    "role2": "MERN | NEXT.js",
+    "role3": "Content Creator",
+    "role4": "Problem Solver",
+    "description": "A systems-driven engineer with full-stack development experience and a growing foundation in materials engineering, focused on building meaningful solutions where software, engineering, and real-world impact intersect"
+  },
+  "about": {
+    "title": "About Me",
+    "description1": "I'm a Full Stack Developer with a Bachelor's degree in Mechanical Engineering and a passion for building modern, scalable web applications. My unique journey—from Mechanical Engineering to IT, through customer relations and payroll operations, to now pursuing M.Sc. Materials Engineering at RWTH Aachen—reflects my adaptability and drive to grow across disciplines.",
+    "description2": "At TGH Tech, I architected full-stack platforms handling 100+ concurrent users, improving system uptime to 99.5%, and reducing security vulnerabilities by 85%. I specialize in REST APIs, real-time communication with Socket.io, and building secure, performant web applications using React, Node.js, and MongoDB.",
+    "description3": "Beyond coding, I'm passionate about content creation, videography, and connecting with people. I believe in continuous learning and using technology to create meaningful impact. Currently, I'm also mentoring developers as a MERN Stack Instructor at Entri.",
+    "viewResume": "View Resume",
+    "techStack": "Tech Stack",
+    "programmingLanguages": "Programming Languages",
+    "frontendUI": "Frontend & UI",
+    "backendAPIs": "Backend & APIs",
+    "databasesServices": "Databases & Services",
+    "toolsPlatforms": "Tools & Platforms",
+    "languages": "Languages",
+    "academicResearch": "Academic Research",
+    "batchesis": "Analysis of Tribological Properties of Mustard Seed Oil as Lubricant"
+  },
+  "experience": {
+    "role1": "Masters Student",
+    "role2": "Freelance Trainer (Web Development)",
+    "role3": "Full Stack Developer",
+    "role4": "Full Stack Developer Intern",
+    "role5": "Timekeeping Payroll Assistant",
+    "role6": "Customer Service Representative",
+    "role7": "Business Development Associate",
+    "desc1.1": "Pursuing M.Sc. Materials Engineering",
+    "desc2.1": "Trained 50+ professionals in MERN stack with 85% success rate in skill enhancement",
+    "desc2.2": "Guided students through real-world projects with 90% practical application success",
+    "desc2.3": "Recognized for excellence in teaching and curriculum delivery",
+    "desc3.1": "Reduced security vulnerabilities by ~85% implementing layered middleware including Helmet.js, XSS sanitization, and rate limiting",
+    "desc3.2": "Prevented ~95% of injection attacks through multi-layer input validation and MongoDB sanitization",
+    "desc3.3": "Optimized frontend performance by ~35%, reducing average page load time from 2.8s to 1.8s",
+    "desc3.4": "Improved API reliability by ~90% using structured error handling and rate limiting (1000 req/15min)",
+    "desc3.5": "Architected full-stack platforms with 100+ routes, including real-time messaging using Socket.io",
+    "desc3.6": "Achieved 95%+ TypeScript coverage across 200+ components, improving maintainability and code stability by ~40%",
+    "desc4.1": "Developed and deployed websites using React (frontend) and Node.js/Express/MongoDB (backend)",
+    "desc4.2": "Contributed to live web applications and implemented new features",
+    "desc4.3": "Worked with mentors to implement process improvements and innovative solutions",
+    "desc5.1": "Maintained accurate timekeeping records with 100% payroll accuracy",
+    "desc5.2": "Resolved discrepancies and verified data for compliance",
+    "desc5.3": "Led team of 15 members, improving their performance to professional level",
+    "desc6.1": "Improved customer satisfaction by 20% through calls, emails, and chats",
+    "desc6.2": "Reduced wait times by 25% with efficient call volume management",
+    "desc6.3": "Increased customer retention by 15% through personalized solutions",
+    "desc6.4": "Awarded 'Shining Star' (Best Performer) in October 2022",
+    "desc7.1": "Increased client acquisition by 25% through tailored solutions",
+    "desc7.2": "Boosted customer satisfaction and repeat business by 30%",
+    "desc7.3": "Developed proposals and negotiated contracts, improving conversion rates by 20%"
+  },
+  "projects": {
+    "title": "Projects",
+    "viewAll": "View all projects",
+    "hide": "Hide projects",
+    "findus": {
+      "desc": "Full-stack MERN app helping travelers find accommodation and connect with hosts. Features real-time chat with Socket.io, map integration with Leaflet, JWT authentication, and community-building functionality."
+    },
+    "peoplebusiness": {
+      "desc": "Modern corporate website for HR consulting firm. Built with Next.js for SSR, Storyblok as headless CMS for flexible content management, and Framer Motion for smooth animations."
+    },
+    "projectsmate": {
+      "desc": "Full-stack project management platform for 100+ concurrent users. Real-time collaboration, analytics dashboard, Socket.io messaging, and comprehensive security middleware reducing vulnerabilities by 85%."
+    },
+    "searchive": {
+      "desc": "Job hiring platform with application tracking and API integrations. Developed collaboratively focusing on scalability and seamless user experience for employers and job seekers."
+    },
+    "upstocks": {
+      "desc": "MERN inventory management app enabling seamless product and category management with JWT authentication and automatic stock tracking."
+    },
+    "codera": {
+      "desc": "Dynamic responsive website with React and integrated API for user inquiry management with strong routing functionalities."
+    },
+    "stickynotes": {
+      "desc": "Interactive sticky notes application with vibrant UI and user-friendly note-taking experience."
+    },
+    "analogclock": {
+      "desc": "Responsive analog clock displaying real-time with date information."
+    }
+  },
+  "education": {
+    "degree1": "M.Sc. Materials Engineering",
+    "degree2": "Full Stack Development (MERN)",
+    "degree3": "Bachelor of Technology in Mechanical Engineering",
+    "degree4": "Higher Secondary Education",
+    "degree5": "Secondary School Education",
+    "field1": "Materials Engineering (International Profile)",
+    "field2": "Programming & Web Development",
+    "field3": "Mechanical Engineering",
+    "field4": "Science",
+    "field5": "ICSE Curriculum",
+    "highlights1.1": "Advanced Materials Science and Engineering",
+    "highlights1.2": "Sustainable materials research",
+    "highlights1.3": "International academic excellence",
+    "highlights2.1": "Gained expertise in MongoDB, Express.js, React.js, and Node.js",
+    "highlights2.2": "Developed and deployed dynamic full-stack applications",
+    "highlights2.3": "Refined coding practices, version control, and performance optimization",
+    "highlights3.1": "Thesis: Analysis of Tribological Properties of Mustard Seed Oil as Lubricant",
+    "highlights3.2": "Mastered thermodynamics, fluid mechanics, machine design, and manufacturing",
+    "highlights3.3": "Applied theoretical knowledge to solve real-world engineering challenges",
+    "highlights3.4": "Developed expertise in data analysis, experimentation, and technical reporting",
+    "highlights4.1": "Studied Mathematics, Chemistry, Physics, and Biology",
+    "highlights4.2": "Built solid scientific foundation through coursework and experiments",
+    "highlights4.3": "Conducted data analysis in life sciences lab work",
+    "highlights5.1": "Successfully completed ICSE curriculum with strong foundation in Mathematics, Science, and English",
+    "highlights5.2": "Consistent performance across subjects reflecting analytical and reasoning abilities"
+  },
+  "skills": {
+    "technical": "Technical Skills",
+    "technicalDesc": "Core technologies and frameworks I work with",
+    "professional": "Professional Skills",
+    "professionalDesc": "Communication, leadership, and business expertise"
+  },
+  "creative": {
+    "youtube": "Finding Zen - YouTube Channel",
+    "youtubeDesc": "A two-month solo hitchhiking journey across 15 states in India, documented through a full-time travel vlog. Focused on cultural immersion, human connections, and personal growth, told through authentic storytelling and cinematography.",
+    "watchChannel": "Watch Channel",
+    "interestsTitle": "Interests That Inspire Me",
+    "interest1": "Reading",
+    "interestDesc1": "Self-improvement & personal growth literature",
+    "interest2": "Travel & Culture",
+    "interestDesc2": "Exploring diverse cultures and traditions",
+    "interest3": "Fitness",
+    "interestDesc3": "Active lifestyle through gym and fitness",
+    "interest4": "Tech & Innovation",
+    "interestDesc4": "Staying updated with latest trends",
+    "interest5": "Hands-On Engineering",
+    "interestDesc5": "Dismantling and tinkering with machines"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "description": "I'm always open to discussing new projects, creative ideas, or opportunities to collaborate. Whether you want to chat about tech, content creation, or just connect—feel free to reach out!",
+    "email": "Email",
+    "phone": "Phone",
+    "copyright": "All rights reserved."
+  }
+}
